@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=krish1712204&label=Profile%20views&color=0e75b6&style=flat" alt="krish1712204" /> </p>
 
-- 🌱 I’m currently learning **Python with AIML**
+- 🌱 I’m currently learning **SQL & PYTHON**
 
 - 📫 How to reach me **krishnashelar790@gmail.com**
 
