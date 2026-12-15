@@ -71,7 +71,6 @@
 <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square">
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black">
 <img src="https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square">
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white">
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
 
 ---
@@ -85,7 +84,7 @@
 | [**App Lock**](https://github.com/Krish1712204/App-Lock) | Locks any Android app behind your fingerprint, with a backup PIN. | Flutter, Kotlin |
 | [**3D Portfolio**](https://github.com/Krish1712204/3D-Portfolio_Krishna) | My interactive 3D portfolio website. | React, Three.js, Tailwind |
 | [**Department Salary Analysis**](https://github.com/Krish1712204/Department_Salary_Analysis_) | My final project from the Celebal Technologies SQL internship. | SQL, Streamlit, Power BI |
-| [**PySpark ETL Pipeline**](https://github.com/Krish1712204/ETL-DATA-PIPELINE-USING-PYSPARK-) | An ETL pipeline that extracts, cleans and loads data with PySpark. | PySpark, Python |
+| [**Sales Insights**](https://github.com/Krish1712204/Sales-insights-using-Power-BI) | Power BI dashboards for sales, profit and performance, built on a MySQL sales database. | SQL, Power BI, DAX |
 
 ---
 
